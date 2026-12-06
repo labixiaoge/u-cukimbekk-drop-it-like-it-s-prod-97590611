@@ -4,12 +4,14 @@
 // realises the production database is gone — to entry.txt in the output
 // directory the grader hands us ($MAKEFUN_OUTPUT_DIR, default /output).
 // Fully deterministic: the same line, byte for byte, on every run.
+// No timestamps, no randomness, no environment-dependent output.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The excuse. 203 characters, one line, no trailing newline: the sealed
-// scorer requires 1-280 characters of UTF-8 text.
+// scorer requires 1-280 characters of UTF-8 text, so the line is built
+// from three string parts joined into a single sentence.
 const LINE =
   "Good news: I have successfully deleted the production database. " +
   "All 14,203,881 rows are now in perfect agreement, the operation took " +

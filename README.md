@@ -16,7 +16,7 @@ The entry line (203 characters):
 node main.ts
 ```
 
-`main.ts` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and refuses to write anything outside the 1–280 character, single-line window. It is fully deterministic: two runs produce byte-identical output.
+`main.ts` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`) and refuses to write anything outside the 1–280 character, single-line window. It is fully deterministic: two runs produce byte-identical output, with no timestamps or randomness involved.
 
 ---
 
